@@ -1,0 +1,344 @@
+
+/* =================================
+   1. Global Styling
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 20px;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #F8FAFC;
+    color: #334155;
+    line-height: 1.7;
+}
+
+/* =================================
+   2. Header
+================================= */
+
+header {
+    background-color: #172554;
+    color: white;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h1 {
+    font-size: 26px;
+    font-weight: 700;
+}
+
+header p {
+    color: #CBD5E1;
+    font-size: 14px;
+}
+
+/* =================================
+   3. Navigation
+================================= */
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #60A5FA;
+}
+
+/* =================================
+   4. Main Sections
+================================= */
+
+main {
+    max-width: 1200px;
+    margin: auto;
+}
+
+section {
+    padding: 60px 8%;
+}
+
+section h2 {
+    color: #172554;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+section p {
+    margin-bottom: 12px;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #E2E8F0;
+}
+
+/* =================================
+   5. Hero Section
+================================= */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-content h2 {
+    font-size: 32px;
+}
+
+.hero img {
+    width: 190px;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid white;
+    box-shadow: 0 5px 20px #00000015;
+}
+
+/* =================================
+   6. About Section
+================================= */
+
+#about {
+    background-color: white;
+    border-radius: 12px;
+}
+
+#about p {
+    max-width: 850px;
+}
+
+/* =================================
+   7. Skills Section
+================================= */
+
+#skills ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    list-style: none;
+}
+
+#skills li {
+    background-color: white;
+    color: #2563EB;
+    padding: 10px 22px;
+    border-radius: 8px;
+    font-weight: 500;
+    box-shadow: 0 3px 12px #00000008;
+    transition: transform 0.3s ease;
+}
+
+#skills li:hover {
+    transform: translateY(-4px);
+}
+
+/* =================================
+   8. Projects Section
+================================= */
+
+#projects {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+#projects h2 {
+    grid-column: 1 / -1;
+}
+
+#projects article {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000010;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+#projects article:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 22px #00000018;
+}
+
+#projects article h3 {
+    color: #2563EB;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+/* =================================
+   9. Contact Form
+================================= */
+
+#contact {
+    background-color: white;
+    border-radius: 12px;
+}
+
+#contact form {
+    max-width: 550px;
+}
+
+#contact label {
+    font-weight: 500;
+}
+
+#contact input,
+#contact textarea {
+    width: 100%;
+    padding: 13px;
+    margin: 8px 0 18px;
+    border: 1px solid #CBD5E1;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+#contact input:focus,
+#contact textarea:focus {
+    outline: none;
+    border-color: #2563EB;
+    box-shadow: 0 0 0 3px #2563EB20;
+}
+
+#contact textarea {
+    resize: vertical;
+}
+
+/* =================================
+   10. Button
+================================= */
+
+button {
+    background-color: #2563EB;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+button:hover {
+    background-color: #172554;
+    transform: translateY(-3px);
+}
+
+/* =================================
+   11. Footer
+================================= */
+
+footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* =================================
+   12. Tablet Responsive Design
+================================= */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #projects {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    section {
+        padding: 45px 6%;
+    }
+}
+
+/* =================================
+   13. Mobile Responsive Design
+================================= */
+
+@media (max-width: 480px) {
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .hero img {
+        width: 145px;
+        height: 145px;
+    }
+
+    section {
+        padding: 35px 5%;
+    }
+
+    section h2 {
+        font-size: 23px;
+    }
+
+    #projects {
+        grid-template-columns: 1fr;
+    }
+
+    #projects article {
+        padding: 20px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
