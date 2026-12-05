@@ -30,6 +30,7 @@
           <li><a href="#skills">Skills</a></li>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#contact">Contact</a></li>
+          <li><button type="button" id="theme-toggle">Dark mode</button></li>
         </ul>
       </nav>
     </header>
@@ -112,7 +113,7 @@
             A personal portfolio website to showcase my skills, projects and
             contact information.
           </p>
-          <p>Technologies: HTML</p>
+          <p>Technologies: HTML, CSS and JavaScript</p>
         </article>
 
         <article>
@@ -131,7 +132,7 @@
       <section id="contact">
         <h2>Contact Me</h2>
 
-        <form action="#" method="post">
+        <form action="#" method="post" novalidate>
           <label for="name">Full Name:</label>
           <br />
           <input
@@ -152,6 +153,7 @@
             placeholder="Enter your email"
             required
           />
+          <span id="email-error" class="error" aria-live="polite"></span>
           <br /><br />
 
           <label for="message">Your Message:</label>
@@ -167,6 +169,7 @@
           <br /><br />
 
           <button type="submit">Send Message</button>
+          <p id="form-status" aria-live="polite"></p>
         </form>
       </section>
     </main>
@@ -178,5 +181,8 @@
       <p>© 2026 Krishna Prajapati. All Rights Reserved.</p>
       <p>Thank you for visiting my portfolio!</p>
     </footer>
+
+    <button type="button" id="back-to-top" hidden>&uarr; Top</button>
+    <script src="script.js"></script>
   </body>
 </html>
