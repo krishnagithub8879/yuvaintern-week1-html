@@ -2,6 +2,10 @@
 
 A simple personal portfolio project built with HTML, CSS, and JavaScript.
 
+## Live Demo
+
+https://krishnagithub8879.github.io/yuvaintern-week1-html/
+
 ## Features
 
 - Responsive portfolio layout
