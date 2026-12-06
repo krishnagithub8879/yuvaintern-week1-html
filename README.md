@@ -34,4 +34,4 @@ A simple personal portfolio project built with HTML, CSS, and JavaScript.
 
 ## Author
 
-**krishnagithub8879**
+**Krishna Prajapati**
